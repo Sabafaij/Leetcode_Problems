@@ -280,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Sabafaij/Leetcode_Problems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Sabafaij/Leetcode_Problems/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Sabafaij/Leetcode_Problems/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Sabafaij/Leetcode_Problems/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Sabafaij/Leetcode_Problems/tree/master/0343-integer-break) |
 | [0371-sum-of-two-integers](https://github.com/Sabafaij/Leetcode_Problems/tree/master/0371-sum-of-two-integers) |
 | [0445-add-two-numbers-ii](https://github.com/Sabafaij/Leetcode_Problems/tree/master/0445-add-two-numbers-ii) |
@@ -644,4 +645,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sabafaij/Leetcode_Problems/tree/master/3411-maximum-subarray-with-equal-products) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Sabafaij/Leetcode_Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
